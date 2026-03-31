@@ -1,0 +1,8 @@
+soma_notas = 0
+for i in range (1, 4):
+    nota = float(input(f"digite a nota do {1}° bimestre: "))
+    soma_notas += nota
+
+media = soma_notas / 3
+
+print(f"media final: {media:.2f}")
